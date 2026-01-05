@@ -1,0 +1,13 @@
+@media screen and (max-width: 900px) {
+  navbar{
+    height: 21vh;
+    flex-direction: column;
+    justify-content:center;
+  }
+  #Search .Search{
+    width: 44vw;
+  }
+  .info{
+    display: none;
+  }
+}
